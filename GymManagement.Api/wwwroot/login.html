@@ -1,0 +1,13 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ورود | GymFlow</title><link rel="stylesheet" href="css/app.css"></head>
+<body><div class="login"><h1>GymFlow</h1>
+<form id="f"><label>نام کاربری<input id="u" required autofocus></label><label>رمز عبور<input id="p" type="password" required></label>
+<p class="err" id="fe"></p><button class="btn" style="width:100%">ورود</button>
+<button type="button" class="btn ghost" id="toReg" style="width:100%;margin-top:8px">ثبت نام</button></form>
+<form id="rf" hidden><label>نام کاربری<input id="ru" required minlength="3" maxlength="50"></label>
+<label>رمز عبور (حداقل ۸ کاراکتر)<input id="rp" type="password" required minlength="8"></label>
+<label>تکرار رمز عبور<input id="rp2" type="password" required minlength="8"></label>
+<label>نام باشگاه<input id="rgn" required maxlength="150"></label>
+<label>آدرس باشگاه<input id="rga" required maxlength="300"></label>
+<p class="err" id="re"></p><button class="btn" style="width:100%">ثبت نام</button>
+<button type="button" class="btn ghost" id="toLogin" style="width:100%;margin-top:8px">بازگشت به ورود</button></form>
+</div><script src="js/app.js"></script><script src="js/login.js"></script></body></html>

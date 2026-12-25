@@ -483,3 +483,6 @@ $RECYCLE.BIN/
 
 GymManagement.Api/appsettings.json
 GymManagement.Api/appsettings.Development.json
+
+!GymManagement.Application/DTOs/Logs/
+!GymManagement.Application/DTOs/Logs/**
